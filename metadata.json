@@ -1,0 +1,10 @@
+{
+  "uuid": "screenguard@manor7777.github.io",
+  "name": "ScreenGuard",
+  "description": "Asks before any app captures the screen, shows which app it was, and keeps a history. Also shows gnome-shell's memory so capture leaks are visible.",
+  "shell-version": [
+    "50"
+  ],
+  "version-name": "0.1",
+  "url": "https://github.com/manor7777/screenguard"
+}

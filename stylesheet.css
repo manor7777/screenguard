@@ -1,0 +1,27 @@
+.screenguard-label {
+    font-feature-settings: "tnum";
+    margin-left: 4px;
+}
+
+.screenguard-warn {
+    color: #f6d32d;
+}
+
+.screenguard-alert {
+    color: #ff7b63;
+}
+
+.screenguard-active .system-status-icon {
+    color: #ff7b63;
+}
+
+.screenguard-details {
+    font-size: 0.9em;
+    color: #c0bfbc;
+    padding-top: 6px;
+}
+
+.screenguard-log-item {
+    font-size: 0.9em;
+    font-feature-settings: "tnum";
+}
